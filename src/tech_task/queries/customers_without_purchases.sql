@@ -1,0 +1,3 @@
+-- Find the customers who have never made a transaction.
+--
+-- Return one column, cust_id, ordered by cust_id.

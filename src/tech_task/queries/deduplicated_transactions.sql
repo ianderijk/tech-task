@@ -1,0 +1,5 @@
+-- VIEW: the result of this query becomes a view called `deduplicated_transactions`,
+-- which later queries can select from like a table.
+--
+-- Some transactions appear more than once in `transactions` with identical
+-- values. Return every transaction exactly once, keeping all of its columns.

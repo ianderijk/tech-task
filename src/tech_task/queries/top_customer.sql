@@ -1,0 +1,7 @@
+-- Find the customer who has spent the most. Use the `sales` view and exclude
+-- sales that were refunded. Product prices are stored in pence.
+--
+-- Return a single row with two columns, in this order:
+--   1. the customer's cust_id
+--   2. the total they spent as text formatted like £1234.56
+--      (a £ sign, no thousands separator, always two decimal places)

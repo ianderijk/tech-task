@@ -1,0 +1,4 @@
+-- Find the customers who made a purchase in every month covered by the data.
+-- Use the `sales` view and exclude sales that were refunded.
+--
+-- Return one column, cust_id, ordered by cust_id.

@@ -1,0 +1,12 @@
+-- Find the two best-selling products in each calendar month by units sold.
+-- Use the `sales` view and exclude sales that were refunded. Each sale is for
+-- a single unit of one product.
+--
+-- If products sell the same number of units, they share the same rank, and
+-- every product ranked first or second should be returned.
+--
+-- Return three columns, in this order:
+--   1. the month as text formatted like 2026-01
+--   2. the product name
+--   3. the number of units sold
+-- ordered by month, then units sold (highest first), then product name.

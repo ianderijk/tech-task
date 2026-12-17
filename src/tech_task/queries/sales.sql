@@ -1,0 +1,10 @@
+-- VIEW: the result of this query becomes a view called `sales`, which later
+-- queries can select from like a table. Build it from `deduplicated_transactions`.
+--
+-- A refund is a transaction whose `reversal` holds the tran_id of the sale it
+-- refunds. Every other transaction is a sale.
+--
+-- Return one row per sale (no refund rows) with these columns:
+--   tran_id, tran_date, cust_id, prod_id, refund_date
+-- where refund_date is the date of the sale's refund, or NULL if it was not
+-- refunded. tran_date and refund_date should be dates.

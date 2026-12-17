@@ -1,0 +1,9 @@
+-- Calculate the revenue for each calendar month. Use the `sales` view and
+-- exclude sales that were refunded, so a refund reduces the revenue of the
+-- month the sale was made in. Product prices are stored in pence.
+--
+-- Return one row per month, ordered by month, with three columns in this order:
+--   1. the month as text formatted like 2026-01
+--   2. the month's revenue in pence
+--   3. the change in revenue from the previous month in pence
+--      (NULL for the first month)
